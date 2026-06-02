@@ -139,11 +139,3 @@ You can host releases for free using [GitHub Releases](https://github.com/featur
 
 ---
 
-## Portfolio highlights
-
-If you are reviewing this as a project:
-
-- demonstrates **real-time behavioral biometrics**
-- includes **cross-language integration** (C++ + Python + Qt)
-- shows **production concerns** (startup orchestration, logs, deployment packaging)
-- balances ML logic with practical UX and safety controls
