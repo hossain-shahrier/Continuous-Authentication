@@ -1,0 +1,12 @@
+﻿Continuous Auth release package: ContinuousAuth-v1.0.0
+
+Quick install:
+1) Install Python 3.10+ on target machine
+2) Open PowerShell in this folder
+3) Run: pip install -r requirements.txt
+4) Run: collector\build.bat
+5) Run: Launch Continuous Auth.bat
+
+Optional:
+- scripts\create_shortcut.ps1
+- scripts\install_startup.ps1

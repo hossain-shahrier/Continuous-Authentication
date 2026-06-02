@@ -1,0 +1,7 @@
+artifacts/*
+!artifacts/.gitkeep
+collector/collector.exe
+__pycache__/
+*.pyc
+.venv/
+venv/
